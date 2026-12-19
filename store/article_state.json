@@ -1,0 +1,279 @@
+{
+ "simonw": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T15:06:01Z",
+  "last_modified": "Fri, 18 Dec 2026 21:31:00 GMT"
+ },
+ "latent": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z",
+  "etag": "W/\"e7cfb-dUkEjFYi9RJLhU8U4uLTvpRkecM\"",
+  "last_modified": "Sat, 19 Dec 2026 09:05:19 GMT"
+ },
+ "raschka": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "W/\"2a669c-pn0JM8YR4N526wdy7Idvg6ZU1Us\""
+ },
+ "interconnects": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "W/\"86ca5-lxpzQOs4hy8dXjv/3o9FIxxtQXE\""
+ },
+ "importai": {
+  "last_attempt": "2026-12-17T17:54:32Z",
+  "consecutive_failures": 3,
+  "last_error": "HTTP 403",
+  "next_due": "2026-12-19T17:54:32Z",
+  "last_success": "2026-12-12T18:02:05Z",
+  "etag": "W/\"689e9-0rpNmu6sDq4a1ozTaLkjv65jNCc\""
+ },
+ "hfblog": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z",
+  "etag": "W/\"7a8d-4TwuJIA+WvL8s7eCi6YUz/hfN50\""
+ },
+ "hfpapers": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z"
+ },
+ "arxiv-cl": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "fbb1ecf89c89e89906ed6939da2d4933fce1dc2ce8c83628eebd0b03305193e2"
+ },
+ "openai": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z"
+ },
+ "deepmind": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "\"BrwF4Q\"",
+  "last_modified": "Fri, 11 Dec 2026 14:59:34 GMT"
+ },
+ "googleresearch": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "last_modified": "Fri, 18 Dec 2026 22:05:00 GMT"
+ },
+ "anthropic-news": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z"
+ },
+ "anthropic-eng": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z"
+ },
+ "lilian": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"6a55d3e4-13718\"",
+  "last_modified": "Tue, 14 Jul 2026 06:15:00 GMT"
+ },
+ "eugene": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"2924bf2128aa724f0bf1635a01985ad4\"",
+  "last_modified": "Sun, 18 Oct 2026 16:51:39 GMT"
+ },
+ "hamel": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"e020372e9cecb890c842863a11b2b4f3\"",
+  "last_modified": "Thu, 26 Nov 2026 23:05:55 GMT"
+ },
+ "chip": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"6a6bdc00-532d2\"",
+  "last_modified": "Thu, 30 Jul 2026 23:19:28 GMT"
+ },
+ "karpathy": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-22T09:06:01Z",
+  "etag": "W/\"69d98cd7-d9f5c\"",
+  "last_modified": "Fri, 10 Apr 2026 23:50:47 GMT"
+ },
+ "pragmatic": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "W/\"477bd-q9uNxySJk2ljIjWDdy0ADlOVTGo\""
+ },
+ "fowler": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "\"2a61b-662d5559a5e00\"",
+  "last_modified": "Thu, 17 Dec 2026 14:37:44 GMT"
+ },
+ "ghblog": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z",
+  "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
+  "last_modified": "Mon, 30 Nov 2026 23:06:03 GMT"
+ },
+ "ghchangelog": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-19T21:06:01Z",
+  "etag": "W/\"79570b94cd87550b8f42a7e8f1d1adf6\"",
+  "last_modified": "Mon, 30 Nov 2026 23:06:03 GMT"
+ },
+ "jvns": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"7bea057597c116806f9f509cea1e1fdb-ssl\""
+ },
+ "realpython": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "last_modified": "Sat, 19 Dec 2026 00:12:33 GMT"
+ },
+ "hn": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "next_due": "2026-12-19T15:06:01Z",
+  "last_success": "2026-12-19T09:06:01Z",
+  "last_modified": "Sat, 19 Dec 2026 01:45:19 GMT"
+ },
+ "newport": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"05c3e35330cbe240ca982205dcb5c8b2\"",
+  "last_modified": "Mon, 14 Dec 2026 11:00:00 GMT"
+ },
+ "fs": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"260a32052ff2bed044b8ee78c80ec9f8\"",
+  "last_modified": "Thu, 17 Dec 2026 10:55:00 GMT"
+ },
+ "nesslabs": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"ab06fd393b836dfd626c1f36dbe81b76\"",
+  "last_modified": "Wed, 16 Dec 2026 11:31:52 GMT"
+ },
+ "jamesclear": {
+  "last_attempt": "2026-12-19T09:06:01Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T09:06:01Z",
+  "next_due": "2026-12-22T09:06:01Z",
+  "etag": "W/\"d42939cb224a95f02e7cf5c26edcdf5e\"",
+  "last_modified": "Thu, 19 Nov 2026 23:06:28 GMT"
+ },
+ "scotthyoung": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"fbbb7be1c3a83119846f37591798964a\"",
+  "last_modified": "Thu, 17 Dec 2026 19:19:35 GMT"
+ },
+ "pg": {
+  "last_attempt": "2026-12-16T19:26:28Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-16T19:26:28Z",
+  "next_due": "2026-12-23T19:26:28Z",
+  "etag": "\"cxvp328lqsxsk0j-gzip\"",
+  "last_modified": "Sat, 23 Dec 2023 12:00:01 GMT"
+ },
+ "stratechery": {
+  "last_attempt": "2026-12-19T00:26:34Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-19T00:26:34Z",
+  "next_due": "2026-12-20T00:26:34Z",
+  "etag": "W/\"3e0d19e5eb209473dc5369b4d3d2e5ba\"",
+  "last_modified": "Fri, 18 Dec 2026 18:00:00 GMT"
+ },
+ "lenny": {
+  "last_attempt": "2026-12-18T19:44:19Z",
+  "consecutive_failures": 0,
+  "last_error": null,
+  "last_success": "2026-12-18T19:44:19Z",
+  "next_due": "2026-12-20T19:44:19Z",
+  "etag": "W/\"52082-h527glyN1EpYtr8R7/+VvJK/mZM\""
+ }
+}
